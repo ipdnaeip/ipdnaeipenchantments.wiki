@@ -1,1 +1,1 @@
-Home Page for Ipdnaeip's Enchantments
+This is the wiki for Ipdnaeip's Enchantments
