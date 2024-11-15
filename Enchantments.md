@@ -28,9 +28,9 @@
 | Reach | Mine blocks from further way | Tool | Yes | 4 | Range increase: 0.25 * level |
 | Rebounding | Blocking enemy attacks with a shield knocks them back further | Shield | Yes | 3 | Knockback increase: 0.1 + (0.1 * level) |
 | Reeling | Pull hooked entities further | Fishing Rod | Yes | 4 | Pull increase %: 0.3 * level |
-| Smashing | Certain natural rocks have a rare chance to be destroyed and drop minerals | Pickaxe | Yes | 4 | Iron chance: 0.007 * level, Gold chance: 0.005 * level, Quartz chanceL 0.003 * level |
-| Sniper | Gain increased zoom while aiming a bow and holding sprint | 
-| Sturdy | Reduces knockback from enemy attacks" | 
-| Swatting | Deal extra damage to aerial targets and pull them to the ground | 
+| Smashing | Certain natural rocks have a rare chance to be destroyed and drop minerals | Pickaxe | Yes | 4 | Iron chance: 0.007 * level, Gold chance: 0.005 * level, Quartz chance: 0.003 * level | 
+| Sniper | Gain increased zoom while aiming a bow and holding sprint | Bow | Yes | 2 | Zoom increase %: 0.20 * level |
+| Sturdy | Reduces knockback from enemy attacks" | Legs | Yes | 4 | Knockback multiplier: 4 / (4 + level) |
+| Swatting | Deal extra damage to aerial targets and pull them to the ground | Shovel | Yes | 1 | Damage multiplier: 2 |
 
 Note: Some of the effect values are complicated in the code, so I gave an estimate of how they work. 
