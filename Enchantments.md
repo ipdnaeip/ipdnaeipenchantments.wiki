@@ -19,18 +19,18 @@
 | Lightweight | Increases weapon attack speed | Melee | Yes | 4 | Attack speed increase: 0.1 * level |
 | Marksman | Reduces the inaccuracy of arrows | Bow | Yes | 3 | Inaccuracy decrease: 0.25 * level |
 | Metabolize | Increases the rate at which food restores health | Head | Yes | 4 | Saturated heal time decrease: 0.1 * level, Unsaturated heal time decrease: 0.05 * level |
-| Obscuring | Prevents angering endermen while looking at them |
-| Phalanx | Move faster while holding up a shield |
-| Pork Chopper | Mobs that drop rotten flesh drop pork chops instead | 
-| Quickdraw | Items ready more quickly after swapping to them | 
-| Ranger | Move faster while aiming a bow | 
-| Reach | Mine blocks from further way |
-| Rebounding | Blocking enemy attacks with a shield knocks them back further | 
-| Reeling | Pull hooked entities further |
-| Smashing | Certain natural rocks have a rare chance to be destroyed and drop minerals |
+| Obscuring | Prevents angering endermen while looking at them | Head | No | 1 | |
+| Phalanx | Move faster while holding up a shield | Shield | Yes | 4 | Movement speed %: 0.2 + (0.2 * level) |
+| Pork Chopper | Mobs that drop rotten flesh drop pork chops instead | Sword | No | 1 | |
+| Precision | Multishot arrows fire in a tighter pattern | Crossbow | No | 3 | Angle decrease: 0.25 * level |
+| Quickdraw | Items ready more quickly after swapping to them | Melee | Yes | 3 | Recovery increase %: 0.25 * level |
+| Ranger | Move faster while aiming a bow | Bow | Yes | 4 | Movement speed %: 0.2 + (0.2 * level) |
+| Reach | Mine blocks from further way | Tool | Yes | 4 | Range increase: 0.25 * level |
+| Rebounding | Blocking enemy attacks with a shield knocks them back further | Shield | Yes | 3 | Knockback increase: 0.1 + (0.1 * level) |
+| Reeling | Pull hooked entities further | Fishing Rod | Yes | 4 | Pull increase %: 0.3 * level |
+| Smashing | Certain natural rocks have a rare chance to be destroyed and drop minerals | Pickaxe | Yes | 4 | Iron chance: 0.007 * level, Gold chance: 0.005 * level, Quartz chanceL 0.003 * level |
 | Sniper | Gain increased zoom while aiming a bow and holding sprint | 
 | Sturdy | Reduces knockback from enemy attacks" | 
 | Swatting | Deal extra damage to aerial targets and pull them to the ground | 
-| Precision | Multishot arrows fire in a tighter pattern | 
 
 Note: Some of the effect values are complicated in the code, so I gave an estimate of how they work. 
