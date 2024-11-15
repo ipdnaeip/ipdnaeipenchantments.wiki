@@ -1,8 +1,8 @@
 
-| **Name** | **Description** | **Max Level** | **Applicable Item** |
-| - | - | - | - |
-| Accumulating | Returns all missed arrows to the player and a percentage of arrows that hit their target | 3 |  
-| 
+| **Name** | **Description** | **Applicable Item** | **Can Obtain At Enchanting Table** | **Max Level** | **Effect Values** |
+| - | - | - | - | - | - |
+| Accumulating | Returns all missed arrows and a percentage of arrows that hit their target to the player | Chest | No | 3 | level / (level + 1) |
+| Acrobatics | Increases horizontal air control | Legs | Yes | 
 |
 |
 |
