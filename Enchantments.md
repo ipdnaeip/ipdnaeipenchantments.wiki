@@ -13,7 +13,7 @@
 | Harpooning | Deals damage to mobs hooked with a fishing rod | Fishing Rod | Yes | 3 | Damage: 1 + 0.75 * level |
 | Hunter | Increases the loot obtained from arrow kills | Bow | Yes | 3 | Looting level increase: level |
 | Ice Aspect | Each attack incrementally freezes the target | Sword | Yes | 2 | Freeze duration seconds: 9  (2 * level) |  
-| Lancing | Increases weapon damage and reach while sprinting | Trident | Yes | 5 | Damage increase %: 0.1 * level | Range increase: 0.2 * level |
+| Lancing | Increases weapon damage and reach while sprinting | Trident | Yes | 5 | Damage increase %: 0.1 * level, Range increase: 0.2 * level |
 | Lifesteal | Heal for a percentage of damage dealt | 
 | Lightfoot | Allows the user to walk on powder snow | 
 | Lightweight | Increases weapon attack speed |
