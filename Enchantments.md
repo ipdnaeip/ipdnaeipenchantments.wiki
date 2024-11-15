@@ -19,4 +19,8 @@
 | Lightweight | Increases weapon attack speed |
 | Marksman | Reduces the inaccuracy of arrows |
 | Metabolize | Increases the rate at which food restores health | 
-| Obscuring | Prevents angering endermen while looking at them|
+| Obscuring | Prevents angering endermen while looking at them |
+| Phalanx | Move faster while holding up a shield |
+| Pork Chopper | Mobs that drop rotten flesh drop pork chops instead | 
+| Quickdraw | Reduces knockback from enemy attacks | 
+| Ranger | Move faster while aiming a bow | 
