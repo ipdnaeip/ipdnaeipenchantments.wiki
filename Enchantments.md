@@ -24,6 +24,7 @@
 | Phalanx | Move faster while holding up a shield | Shield | Yes | 4 | Movement speed %: 0.2 + (0.2 * level) |
 | Pork Chopper | Mobs that drop rotten flesh drop pork chops instead | Sword | No | 1 | |
 | Precision | Multishot arrows fire in a tighter pattern | Crossbow | No | 3 | Angle decrease: 0.25 * level |
+| Puncturing | Attacks ignore a flat amount of armor | Melee | Yes | 3 | Armor penetration: 2 * level |
 | Quickdraw | Items ready more quickly after swapping to them | Melee | Yes | 3 | Recovery increase %: 0.25 * level |
 | Ranger | Move faster while aiming a bow | Bow | Yes | 4 | Movement speed %: 0.2 + (0.2 * level) |
 | Reach | Mine blocks from further way | Tool | Yes | 4 | Range increase: 0.25 * level |
